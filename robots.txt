@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://novidades.liscrm.com.br/sitemap.xml
